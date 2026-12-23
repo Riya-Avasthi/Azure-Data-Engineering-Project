@@ -1,0 +1,16 @@
+{
+	"name": "riyaazureprojectdf",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "7d8b52bd-d3ff-4c24-bcb8-1dbc81f38006",
+		"tenantId": "94ae2cfc-e1ac-4be2-9dc4-91df813b9195"
+	}
+}
